@@ -1,0 +1,26 @@
+{
+  "name": "@module-library/payment-fields-headless",
+  "version": "1.0.0",
+  "description": "Headless multi-step payment form hook for Stripe Elements — bring your own UI",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "bun test"
+  },
+  "keywords": ["stripe", "payment", "react", "hook", "headless", "typescript"],
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=18",
+    "@stripe/stripe-js": ">=3",
+    "@stripe/react-stripe-js": ">=2"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

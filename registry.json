@@ -1,0 +1,33 @@
+{
+  "last_updated": "2026-05-14",
+  "total_packages": 3,
+  "packages": [
+    {
+      "name": "auth-shield",
+      "layer": "logic",
+      "path": "packages/logic/auth-shield",
+      "version": "1.0.0",
+      "description": "JWT + refresh-token auth strategy with role-based access control",
+      "keywords": ["auth", "jwt", "rbac", "refresh-token"],
+      "added": "2026-05-14"
+    },
+    {
+      "name": "payment-fields-headless",
+      "layer": "ui",
+      "path": "packages/ui/payment-fields-headless",
+      "version": "1.0.0",
+      "description": "Headless multi-step payment form hook for Stripe Elements",
+      "keywords": ["stripe", "payment", "form", "react", "headless"],
+      "added": "2026-05-14"
+    },
+    {
+      "name": "stack-compose-gen",
+      "layer": "tools",
+      "path": "packages/tools/stack-compose-gen",
+      "version": "1.0.0",
+      "description": "Generates Docker Compose files for common full-stack configurations",
+      "keywords": ["docker", "compose", "devops", "generator"],
+      "added": "2026-05-14"
+    }
+  ]
+}
