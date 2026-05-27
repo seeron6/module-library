@@ -1,0 +1,38 @@
+{
+  "name": "@module-library/zod-openapi-bridge",
+  "version": "1.0.0",
+  "description": "Generate OpenAPI 3.1 specs from Zod schemas with a tiny route DSL and CLI",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "zod-openapi-bridge": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "bun test"
+  },
+  "keywords": [
+    "zod",
+    "openapi",
+    "swagger",
+    "schema",
+    "codegen",
+    "cli",
+    "typescript",
+    "devx"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.4.0",
+    "zod": "^3.22.0"
+  },
+  "engines": {
+    "node": ">=18",
+    "bun": ">=1.0"
+  }
+}

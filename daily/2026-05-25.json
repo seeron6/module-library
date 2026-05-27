@@ -1,0 +1,86 @@
+{
+  "date": "2026-05-25",
+  "architect": "Lead Systems Architect",
+  "core_logic": {
+    "name": "rag-forge",
+    "version": "1.0.0",
+    "layer": "logic",
+    "path": "packages/logic/rag-forge",
+    "summary": "Modular RAG pipeline with pluggable chunker, embedding provider, vector store, and optional reranker.",
+    "files": [
+      "packages/logic/rag-forge/package.json",
+      "packages/logic/rag-forge/tsconfig.json",
+      "packages/logic/rag-forge/README.md",
+      "packages/logic/rag-forge/src/index.ts",
+      "packages/logic/rag-forge/src/types.ts",
+      "packages/logic/rag-forge/src/chunker.ts",
+      "packages/logic/rag-forge/src/embeddings.ts",
+      "packages/logic/rag-forge/src/store.ts",
+      "packages/logic/rag-forge/src/pipeline.ts"
+    ],
+    "exports": [
+      "RagPipeline",
+      "RecursiveChunker",
+      "OpenAIEmbeddingProvider",
+      "HashEmbeddingProvider",
+      "InMemoryVectorStore",
+      "cosineSimilarity"
+    ]
+  },
+  "interface": {
+    "name": "toast-stream-headless",
+    "version": "1.0.0",
+    "layer": "ui",
+    "path": "packages/ui/toast-stream-headless",
+    "summary": "Headless React hook for real-time toast notifications. Supports SSE/WebSocket transports, dedupe by key, priority queue, TTL, and Tailwind presets.",
+    "files": [
+      "packages/ui/toast-stream-headless/package.json",
+      "packages/ui/toast-stream-headless/tsconfig.json",
+      "packages/ui/toast-stream-headless/README.md",
+      "packages/ui/toast-stream-headless/src/index.ts",
+      "packages/ui/toast-stream-headless/src/types.ts",
+      "packages/ui/toast-stream-headless/src/store.ts",
+      "packages/ui/toast-stream-headless/src/transport.ts",
+      "packages/ui/toast-stream-headless/src/presets.ts",
+      "packages/ui/toast-stream-headless/src/useToastStream.ts"
+    ],
+    "exports": [
+      "useToastStream",
+      "toast",
+      "ToastStore",
+      "SseToastTransport",
+      "WebSocketToastTransport",
+      "tailwindPresets",
+      "baseToastClass",
+      "containerClassByPosition"
+    ]
+  },
+  "tooling": {
+    "name": "zod-openapi-bridge",
+    "version": "1.0.0",
+    "layer": "tools",
+    "path": "packages/tools/zod-openapi-bridge",
+    "summary": "Zod -> OpenAPI 3.1 generator. Programmatic OpenApiBuilder with fluent route DSL plus a CLI for compiling routes modules into openapi.json/yaml.",
+    "files": [
+      "packages/tools/zod-openapi-bridge/package.json",
+      "packages/tools/zod-openapi-bridge/tsconfig.json",
+      "packages/tools/zod-openapi-bridge/README.md",
+      "packages/tools/zod-openapi-bridge/src/index.ts",
+      "packages/tools/zod-openapi-bridge/src/types.ts",
+      "packages/tools/zod-openapi-bridge/src/convert.ts",
+      "packages/tools/zod-openapi-bridge/src/builder.ts",
+      "packages/tools/zod-openapi-bridge/src/cli.ts"
+    ],
+    "exports": [
+      "OpenApiBuilder",
+      "zodToJsonSchema",
+      "createContext",
+      "getComponentSchemas"
+    ],
+    "bin": "zod-openapi-bridge"
+  },
+  "deduplication_check": {
+    "existing": ["auth-shield", "payment-fields-headless", "stack-compose-gen"],
+    "rationale": "Stripe payment UI already exists, so today's UI is a notification layer instead. Auth strategy already exists; today's logic targets AI/RAG (different sub-domain). Docker Compose generator already exists; today's tooling targets API spec generation from schemas."
+  }
+}

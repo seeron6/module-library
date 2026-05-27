@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-05-14",
-  "total_packages": 3,
+  "last_updated": "2026-05-25",
+  "total_packages": 6,
   "packages": [
     {
       "name": "auth-shield",
@@ -28,6 +28,33 @@
       "description": "Generates Docker Compose files for common full-stack configurations",
       "keywords": ["docker", "compose", "devops", "generator"],
       "added": "2026-05-14"
+    },
+    {
+      "name": "rag-forge",
+      "layer": "logic",
+      "path": "packages/logic/rag-forge",
+      "version": "1.0.0",
+      "description": "Modular RAG pipeline: chunking, pluggable embeddings, vector store adapters, retrieval and reranking",
+      "keywords": ["rag", "retrieval", "embeddings", "vector-store", "ai", "llm"],
+      "added": "2026-05-25"
+    },
+    {
+      "name": "toast-stream-headless",
+      "layer": "ui",
+      "path": "packages/ui/toast-stream-headless",
+      "version": "1.0.0",
+      "description": "Headless React hook for real-time toast notifications over SSE or WebSocket with queue, dedup, priority, and Tailwind presets",
+      "keywords": ["toast", "notifications", "react", "headless", "sse", "websocket", "tailwind", "realtime"],
+      "added": "2026-05-25"
+    },
+    {
+      "name": "zod-openapi-bridge",
+      "layer": "tools",
+      "path": "packages/tools/zod-openapi-bridge",
+      "version": "1.0.0",
+      "description": "Generate OpenAPI 3.1 specs from Zod schemas with a tiny route DSL and CLI",
+      "keywords": ["zod", "openapi", "swagger", "schema", "codegen", "cli", "devx"],
+      "added": "2026-05-25"
     }
   ]
 }

@@ -1,0 +1,35 @@
+{
+  "name": "@module-library/toast-stream-headless",
+  "version": "1.0.0",
+  "description": "Headless React hook for real-time toast notifications over SSE or WebSocket, with queue, dedup, priority, and Tailwind class presets",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "bun test"
+  },
+  "keywords": [
+    "toast",
+    "notifications",
+    "react",
+    "headless",
+    "sse",
+    "websocket",
+    "tailwind",
+    "realtime"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "react": "^18.2.0",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=18",
+    "bun": ">=1.0"
+  }
+}
